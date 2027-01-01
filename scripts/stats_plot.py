@@ -51,7 +51,7 @@ def get_stats_list(path):
     game_list = game_list[:len(epoch_data_list)]
 
     if (len(epoch_list) - n//2 + 1 - n//2) - n <= 0:
-        raise Exception('Range to average `n` is too large, set small nubmer')
+        raise Exception('Range to average `n` is too large, set small number')
     clipped_epoch_list = epoch_list[n//2:-n//2+1]
     clipped_step_list = step_list[n//2:-n//2+1]
     clipped_game_list = game_list[n//2:-n//2+1]
