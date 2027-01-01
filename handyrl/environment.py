@@ -58,7 +58,7 @@ class BaseEnvironment:
         raise NotImplementedError()
 
     #
-    # Should be defined in games which has simultaneous trainsition
+    # Should be defined in games which have simultaneous transitions
     #
     def step(self, actions):
         for p, action in actions.items():

@@ -44,7 +44,7 @@ Next, implement `reset()` which resets the game. Then `play()` or `step()` metho
         ...
 
     #
-    # Should be defined in games which has simultaneous transition
+    # Should be defined in games which have simultaneous transitions
     #
     def step(self, actions):
         for p, action in actions.items():
@@ -117,7 +117,7 @@ As the difference between the turn-based game, you need to implement step() and 
 First, `step()` method is required to handle the actions of multi players.
 ```py
     #
-    # Should be defined in games which has simultaneous transition
+    # Should be defined in games which have simultaneous transitions
     #
     def step(self, actions):
         for p, action in actions.items():
